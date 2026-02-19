@@ -1,4 +1,16 @@
 # Vereisingen 
+* Timer 
+* Dishes
+* Customers
+* Customer Types
+* Steps to prepare
+* Interactive Points
+* Reward System
+* Failure Consequences
+* Visual Feedback
+* UI
+* Mobile
+* Audio
 
 # Timer
 
