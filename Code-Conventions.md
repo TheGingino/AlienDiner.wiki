@@ -16,8 +16,9 @@
 * PascalCase for classes 
 * Prefix interface names with a capital “I”
 ```
-function test() {
-  console.log("notice the blank line before this function?");
+public class LevelTimer : MonoBehaviour
+{
+
 }
 ```
 
@@ -26,13 +27,46 @@ function test() {
 * Use camelCase for parameters.
 * Methods returning bool should ask questions.
 ```
-function test() {
-  console.log("notice the blank line before this function?");
-}
+private IEnumerator CustomerBehavior(float waitTime)
+    {
+        while (waitTime > 0)
+        {
+            DecreaseSliderValue();
+            if (hasBeenServed)
+            {
+                _animator.SetBool("Sit", true);
+                currentState = CustomerStates.SERVED;
+                Debug.Log("Customer received food!");
+                break;
+            }
+            waitTime -= Time.deltaTime;
+            yield return null;
+        }
+        
+        if (!hasBeenServed && customerTimerSlider.value <= 0)
+        {
+            if (customerSO.customerType == CustomerType.ANNOYING)
+            {
+                Debug.Log("Customer got tired of waiting and left!");
+                currentState = CustomerStates.LEAVING;
+                customerWaypoints = _waypointToLeave.waypointToLeave;
+                hasLeftAngry.Invoke();
+                LeaveRestaurant();
+            }
+        }
+    }
 ```
 # Events
 ```
-function test() {
-  console.log("notice the blank line before this function?");
-}
+[SerializeField] private UnityEvent hasFinishedEating;
+[SerializeField] private UnityEvent hasLeftAngry;
+
+### Timer Script
+public static void RegisterCustomer(Customer customer)
+    {
+        if (_instance != null)
+        {
+            customer.HasLeftAngry.AddListener(_instance.ApplyPenalty);
+        }
+    }
 ```
