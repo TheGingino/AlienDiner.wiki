@@ -321,12 +321,4 @@ Gino: Endscreen, github aangevoegd, readme, bugfixes, Unity canvas.
 Struggles: stress
 
 # Retrospective 
-## De Game
-### Wat ging goed
-
-### Wat ging fout
-## Het process
-### Wat ging goed
-### Wat ging minder goed
-### Wat ging fout
-### Wat gaan we verbeteren
+![Foto van de retrospective in Miro]()
