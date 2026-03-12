@@ -58,183 +58,20 @@ In de Customer script staat zijn gedrag in. Wanneer hij kiest om weg te lopen of
 
 ![Animation]("gif van de klanten")
 
-### Flowchart voor CustomerSO:
-```mermaid
-classDiagram
-    class CustomerSO {
-        +CustomerType customerType
-        +GameObject customerPrefab
-        +float customerTimer
-        +float customerFoodTimer
-        +int customerMoney
-        -OnEnable()
-    }
 
-    class CustomerType {
-        <<enumeration>>
-        AVERAGE
-        ANNOYING
-        PATIENT
-        DRIVETHROUGH
-    }
-    CustomerSO --> CustomerType : uses
-
-
-```
-
-### Flowchart Customer by Gino Schaap
-```mermaid
-flowchart TD
-    A([Customer Spawned]) --> B[Start]
-    B --> C[Find WaypointToLeave\nFind Slider\nGet Animator\nRegister with Timer]
-    C --> D{Update Loop}
-
-    D -->|State == HUNGRY\n& coroutine not started| E[StartCoroutine CustomerState\nSet _hasCoroutineStarted = true]
-    D -->|Otherwise| D
-
-    E --> F{Check customerType}
-    F -->|ANNOYING| G[AnnoyingCustomer]
-    F -->|AVERAGE| H[NormalCustomer]
-    F -->|PATIENT| I[PatientCustomer]
-
-    G & H & I --> J[CustomerBehavior Loop\nwaitTime > 0]
-
-    J --> K[DecreaseSliderValue]
-    K --> L{hasBeenServed?}
-
-    L -->|Yes| M[Animator: Sit = true\nState = SERVED\nBreak loop]
-    L -->|No| N[waitTime -= deltaTime]
-    N --> J
-
-    J -->|waitTime <= 0| O{!hasBeenServed\n& slider <= 0\n& ANNOYING type?}
-    O -->|Yes| P[State = LEAVING\nSet angry waypoints\nInvoke hasLeftAngry]
-    O -->|No| Q([End - Customer stays idle])
-
-    P --> R[LeaveRestaurant\nStartCoroutine MoveToExit]
-
-    M --> S[ServeFood called externally]
-    S --> T[hasBeenServed = true\nState = SERVED\nHide orderImage\nStartCoroutine EatThenLeave]
-
-    T --> U[Wait 5 seconds]
-    U --> V[State = LEAVING\nSet normal waypoints\nDropMoney\nLeaveRestaurant]
-    V --> R
-
-    R --> W[Animator: Walk = true]
-    W --> X{Reached all\nwaypoints?}
-    X -->|No| Y[MoveTowards next waypoint\nRotate towards waypoint]
-    Y --> X
-    X -->|Yes| Z[Animator: Walk = false]
-    Z --> AA([Destroy gameObject])
-
-    style A fill:#4CAF50,color:#fff
-    style AA fill:#f44336,color:#fff
-    style Q fill:#9E9E9E,color:#fff
-    style M fill:#2196F3,color:#fff
-    style P fill:#FF9800,color:#fff
-    style V fill:#9C27B0,color:#fff
-```
 ## Waypoints by Gino Schaap
 De waypoints zijn er voor de klanten om het gebouw te kunnen verlaten. de eerste is voor een van de klanten soorten om het gebouw vervroegd te verlaten en de inside is voor de normale klant als ze klaar zijn met eten en de drive through voor de drivethrough klant om weg te gaan
 
-### Class Diagram voor de Waypoints:
 
-```mermaid
-classDiagram
-    class WaypointToLeave {
-        +GameObject[] waypointToLeave
-        +GameObject[] insideWaypointToLeave
-        +GameObject[] driveThroughWaypointToLeave
-    }
-
-```
 ## Reward System by Gino Schaap
 Dit is de manier hoe het hoeveelheid geld dat je hebt gemaakt en de hoeveelheid customers op je scherm staat die zich aanpast als er wat bij komt
 
 ## Timer V2 by Gino Schaap
 De timer is er als een tijds limiet voor de speler zodat ze lichtelijk gehaast de klankten moeten serven en geld moeten verzamelen voordat de tijd voorbij is
 
-### Class Diagram voor Timer V2 by Gino Schaap
-```mermaid
-classDiagram
-    class RewardSystem {
-        -int money
-        -int customerServed
-        -TextMeshProUGUI moneyText
-        -TextMeshProUGUI customerServedText
-        +AddMoney(int amount)
-        +IncrementCustomerServed()
-        -UpdateUI()
-    }
-
-    class Timer {
-        -Image clockImage
-        -TextMeshProUGUI timerText
-        -float startTime
-        -float currentTime
-        -bool isRunning
-        -static Timer _instance
-        +static RegisterCustomer(Customer)
-        +ApplyPenalty()
-        -UpdateDisplay()
-        -OnTimerComplete()
-    }
-
-    class Customer {
-        +CustomerSO CustomerSO
-        +UnityEvent HasLeftAngry
-        +ServeFood()
-        +SetDesiredDish(DishType)
-        +IsWaitingFor(DishType) bool
-    }
-
-    Timer --> Customer : listens to HasLeftAngry
-    RewardSystem ..> Customer : tracks served
-```
 
 ## Win Lose Screen by Gino Schaap
 Dit scherm komt naar boven als de timer om is en hij laat het verdiende geld zien, of je genoeg klanten hebt geserveerd en er staat of je hebt gewonnen of hebt verloren.
-
-###
-```mermaid
----
-config:
-  layout: elk
----
-flowchart TD
-    A([CheckWinLoseCondition called]) --> B[Find RewardSystem]
-    B --> C{rewardSystem != null?}
-    C -->|No| D([Do nothing])
-    C -->|Yes| E{customerServed >=\ncustomersNeededToWin?}
-
-    E -->|Yes| F[ShowWinScreen]
-    E -->|No| G[ShowLoseScreen]
-
-    F --> H[UpdateWinScreenStats\nTime.timeScale = 0]
-    G --> I[UpdateWinScreenStats\nTime.timeScale = 0]
-
-    H & I --> J[Find RewardSystem again]
-    J --> K{rewardSystem != null?}
-    K -->|No| L[Skip stats update]
-    K -->|Yes| M{customerServed >=\ncustomersNeededToWin?}
-
-    M -->|Yes| N[StatusText = YOU WIN!]
-    M -->|No| O[StatusText = YOU LOSE!]
-
-    N & O --> P[Update MoneyText\nUpdate CustomerText]
-    L & P --> Q[winLoseScreen.SetActive true]
-
-    R([MainMenu called]) --> S[Time.timeScale = 1\nLoad StartScreen]
-    T([ReloadLevel called]) --> U[Time.timeScale = 1\nLoad Main]
-
-    style A fill:#2196F3,color:#fff
-    style D fill:#9E9E9E,color:#fff
-    style N fill:#4CAF50,color:#fff
-    style O fill:#f44336,color:#fff
-    style R fill:#9C27B0,color:#fff
-    style T fill:#9C27B0,color:#fff
-    style S fill:#9C27B0,color:#fff
-    style U fill:#9C27B0,color:#fff
-```
 
 
 ## PlayerMovement by Nikki van Wijngaarden
