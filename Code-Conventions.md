@@ -3,8 +3,7 @@
 * Prefix underscores for private variables
 ## Examples
 ```
- private var _clockTimer
- elapsedTime
+ private Image _clockTimer
  [SerializeField] private TextMeshProUGUI countdownText
 ```
 
