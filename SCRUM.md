@@ -1,5 +1,5 @@
 # Stand ups
-11/02/2026 10:08
+### 11/02/2026 10:08
 * Bo: Basic alien model
 * Robin: Prop preparation
 * Gui: Food dish concepting
@@ -9,7 +9,7 @@
 * Nikki: Point click movement 
 * Gino: Trello opzetten, opzet documentatie document 
 
-12/02/2026 09:13
+### 12/02/2026 09:13
 * Bo:   Alien model
 * Robin: verder met met de diner kant moduleren
 * Gui: food models
@@ -29,7 +29,7 @@
 * Nikki: Mn code voor het lopen dubbel checken beginnen aan customer to table
 * Gino: permissions pr geven, klanten soorten afmaken, beoordelingsformulier stage, code conventies 
 
-16/02/2026 09:07
+### 16/02/2026 09:07
 * Bo: aliens riggen en misschien anis
 * Robin: Buas model afronden en stoelen texturen
 * Gui: buas project afronden, milkshake + burger af
@@ -39,7 +39,7 @@
 * Nikki: ziek
 * Gino: alles bij elkaar mergen into develop en testen, basis van de wiki 
 
-18/02/2026 09:17
+### 18/02/2026 09:17
 * Bo: alien animaties (sitting down, eating)
 * Robin: ronde booth model
 * Gui: Ziek
@@ -49,7 +49,7 @@
 * Nikki: Drag drop customer af maken (wil die af hebben vandaag)
 * Gino: ik ga de Customer Behavior afmaken en proberen dingen samen te voegen voor testen 
 
-19/02/2026 09:21
+### 19/02/2026 09:21
 * Bo: alien animaties importen
 * Robin: Ziek
 * Gui: Ziek
@@ -59,7 +59,7 @@
 * Nikki: ik ga vandaag de bugs fixen in de customer drag en het proberen vandaag te pushen
 * Gino: mergen into develop 
 
-20/02/2026 13:14
+### 20/02/2026 13:14
 * Iedereen Sprint review + Retro 
 * Bo: Drive through en window models
 * Robin: Entry/Exit door model
@@ -70,7 +70,7 @@
 * Nikki: Customer drag function
 * Gino: bezig met klant bestellingen, reward system 
 
-02/03/2026 09:14
+### 02/03/2026 09:14
 * Bo: Verder aan drive through model, beginnen aan ui (plannen)
 * Robin: window frames, kijken op trello
 * Gui: kitchen appliences texturen, layout bespreken
@@ -80,7 +80,7 @@
 * Nikki:
 * Gino: reward system
 
-04/03/2026 09:23
+### 04/03/2026 09:23
 * Bo: Animatie van waiter fixen, daarna een andere taak oppakken
 * Robin:  Verder aan UI (Food icons)
 * Gui: Room texturing, andere texture taken
@@ -90,7 +90,7 @@
 * Nikki: Nederlands, laatse paar dingen van customer to table afmaken
 * Gino: Reward system to main scene, art implementeren tot dev werk 
 
-06/03/2026 09:19
+### 06/03/2026 09:19
 * Bo: Door met UFO, daarna iets ander oppakken
 * Robin: verder aan UI, verder iets modelen if needed
 * Gui: texture list afmaken 
@@ -100,7 +100,7 @@
 * Nikki: Juul helpen met tafels en aan nederlands
 * Gino: Dingen bij elkaar zetten en daarna iets anders oppakken 
 
-09/03/2026 09:09
+### 09/03/2026 09:09
 * Bo: BUAS
 * Robin:
 * Gui: Buas
@@ -110,7 +110,7 @@
 * Nikki: mn visuals werkend maken in de main zoals de seat hight en de tap marker mijn github dingen readme ready maken
 * Gino: consequenties bij valen oppakken en testen 
 
-11-3-2025 09:14
+### 11-3-2025 09:14
 * Bo: Verder met Effects, helpen met art implementen
 * Robin: verder met UI, met focus op het start schem
 * Gui:  Ziek (textures)
@@ -120,7 +120,7 @@
 * Nikki:  visuals er in zetten, layers fixen, navmesh fixen en github
 * Gino: art implementeren, changes maken qua spawnpoints, customer code base opssplitsen, github
 
-12-3-2025 09:43
+### 12-3-2025 09:43
 * Bo:  Helpen waar nodig is 
 * Robin: 
 * Gui: textures voor muren/vloer fixen, presentatie
@@ -140,7 +140,7 @@
 * Nikki: begonnen aan de player movement tot ik weg moest en weer unity gecloned
 * Gino: whitebord inelkaar gevlanst (met Kiana), Trello gewerkt, begonnen aan de klanten en het spawnen ervan 
 
-12/02/2026 15:37
+### 12/02/2026 15:37
 * Bo: Alien model en textures, Unity Art folder structure geupdate
 * Robin: Stoelen gemodeld en nu bezig met UV unwrappen
 * Gui: Fries model getextures, Short Logo gemaakt
@@ -151,7 +151,7 @@
 * Gino: ik heb gewerkt aan customer spawning despawning en een start gemaakt aan de state switching van honger naar served en finished zijn 
 
 
-13/02/2026 15:35
+### 13/02/2026 15:35
 * Bo: alien models afgemaakt en getextured en in unity
 * Robin: Huisarts, bank uv unwrap en exported
 * Gui: milkshake model + texture gemaakt
@@ -161,7 +161,7 @@
 * Nikki: groot deel van de customer to table uit gewerkt en een deel er voor gecodeert (ben zelfs nog bezig)
 * Gino: drive though spawning/despawning, built in timer gemaakt voor eten, kleine visualisaties, eindbeoordeling ingeleverd 
 
-16/02/2026 15:40
+### 16/02/2026 15:40
 * Bo: Gewerkt aan alien rigs en animatie, Walk animatie af
 * Robin: Banken getextured en tafels UV unwrapped en textured
 * Gui: Textures van de milkshake, Texture voor alle 3 aliens
@@ -171,7 +171,7 @@
 * Nikki: ZIEK
 * Gino: Conventie Meeting, Geholpen met Dev pushen en technische verschillen binnen in de klanten
 
-18/02/2026 15:41
+### 18/02/2026 15:41
 * Bo: Gewerkt aan de alien animaties en buas, Niet fout
 * Robin: Booths gemaakt en in unity gezet ander team geholpen met shaders fixen. Wat moeite met texture
 * Gui: ZIEK
@@ -181,7 +181,7 @@
 * Nikki: Bijna de customer to table afgemaakt. Laptop deed dom en veel progress kwijt geraakt.
 * Gino: ALl technische verschillen voor de klanten gemaakt en de timer gefixt. EN begonnen aan de reward system. Afleiding door resultaten
 
-19/02/2026 15:44
+### 19/02/2026 15:44
 * Bo: Alien animaties in unity, Drive through model begonnen, Min Geholpen.
  Struggles: Importen van animaties was wat lastig maar is gelukt
 * Robin: MIA
@@ -197,7 +197,7 @@ Struggles: Irritatie van alles dat bewoog op de gang.
 * Gino: Geholpen met mergen en tijdelijks git problemen opgelost, Aanpassing gemaakt aan de drivethrough spawns en andere customer logic ervoor geschreven.
 Struggles: Git zelf die problemen heeft 
 
-20/02/2026 15:33
+### 20/02/2026 15:33
 * Bo: drive through model + new animations for main character 
 Struggles: animations importing
 * Robin: deur gemodeled/uv, onderzoek naar shaders 
@@ -213,7 +213,7 @@ Struggles: nee
 * Gino: eten bestellen afgemaakt, sprint ingeplanned, bugs fixing
 Struggles: nee
 
-02/03/2026 15:44
+### 02/03/2026 15:44
 * Bo: Veel in unity art gefixt, Drive through remade, Andere geholpen
 Struggles: Concentratie
 * Robin: schetsen voor de ramen, gemodeld en geunwrapped (staan in unity), UI element voor de Milkshake gemaakt
@@ -231,7 +231,7 @@ Struggles:
 * Gino: Reward system gewerkt, vrijwel af, Paar veranderingen aan enemy behavoir
 Struggles: Fried brain
 
-04/03/2026 15:39
+### 04/03/2026 15:39
 * Bo: In unity gewerkt,  Animation voor MC gefixt en Aan UVO model gestart
 Struggles: Stress wegens buiten school
 * Robin: Milkshake UI, Fry UI, Muren en de deur en nu bezig met timer
@@ -249,7 +249,7 @@ Struggles: Oog ontsteking en seat highlight wilt niet werken
 * Gino: Reward system geimplementeerd, Customer models aan de Prefab toegevoegd, Nieuwe waypoint array voor leaven + dynamic, Bug fixen + testen
 Struggles: Niet bepaald
 
-06/03/2026 15:38
+### 06/03/2026 15:38
 * Bo: UVO gemodeld en een plantje gemaakt 
 Struggles: NIet perse
 * Robin: Timer UI afgemaakt en in unity geport, Ben bezig met Main screen
@@ -267,7 +267,7 @@ Struggles: Oog ontsteking, Concentratie
 Gino: Werk samen gevoegd in main scene, poging tot bug fixen, Build gemaakt en boord schoongemaakt
 Struggles: Nah
 
-09/03/2026 15:21
+### 09/03/2026 15:21
 * Bo: 
 * Robin: Ui voor bestellen en betalen
 Struggles: thuis zitten, geen tekentablet, mn honden
@@ -284,7 +284,7 @@ Struggles:
 * Gino: De Timer herschreven, bugs gefixt en belastingsaangifte
 Struggles: geen 
 
-11-3-2025 15:39
+### 11-3-2025 15:39
 * Bo: Effecten gemaakt, github docu meeting, Github taken
 Struggles: Nah
 * Robin: Start screen afgemaakt en gepushed, hamburger af en gepushed
@@ -302,7 +302,7 @@ Struggles: Github wou NIET pushen wat er gemaakt was.
 * Gino: Flowcharts en Classdiagrams, Start inelkaar geflanst (in unity), git wiki gewerkt
 Struggles: Nah
 
-12-3-2025 15:51
+### 12-3-2025 15:51
 * Bo: Effecten gemaakt, in unity dingen gefixt, animaties voor scene, Toaster gemaakt, Pipeline document art gemaakt, 
 Struggles: Stress
 * Robin: Tuto screen, Burger finish, Order balk gefixt, UI, 
