@@ -321,5 +321,63 @@ Struggles: actieve github problemen.
 * Gino: Endscreen, github aangevoegd, readme, bugfixes, Unity canvas. 
 Struggles: stress
 
+
+# Sprint Reviews
+```
+Feedback sprint review 1 proef proeve
+##################################################################################
+
+Team 2
+ 
+Devs en Arists apart..
+ 
+ 
+Diner Dash alien edition.
+ 
+* doelgroep niet ingegaan op wat deze doelgroep leuk vind qua games..
+ 
+* planning niet te lezen..
+ 
+* werken jullie agile? hebben jullie userstories?
+ 
+* laat je features duidelijk zien! prototypes zijn nog niet duidelijk.
+
+zijn de features af dan?
+ 
+*code is onleesbaar
+
+Wat is de reden voor de code? wat heeft de klant hier aan?
+ 
+doet de timer al wat behalve dat het een visual is?
+ 
+* vooral lossen features maar waar komt het bij elkaar?
+
+Laat dan even een mockup zien en geef daar uitleg bij
+
+laat iets zien waarmee ik een idee krijg hoe het spel gaat werken.
+
+Dit zijn losse flodders maar er komt voor mij nu geen beeld bij elkaar..
+ 
+ 
+Waarom geen placeholder animaties voor de characters?
+ 
+ 
+ 
+* omschrijf niet alleen je stijl maar laat het dan zien. gebruik referentie materiaal
+
+art thema lijkt me leuk maar heb geen beeld van het geheel..
+
+Hoe komt het gedrag van de klanten terug in de vormgeving???  ze zijn nu generic.. Geef ze een uniek karakter
+ 
+//wat is de view van de game?//
+ 
+leuk die drive through qua variatie
+ 
+* pas aan het eind krijg ik een beeld.
+ 
+* Wat zijn jullie mechanics? ik heb hier nu geen overzicht van wat moet je allemaal doen? hoe maak je eten? 
+```
+
+
 # Retrospective 
 ![Foto van de retrospective in Miro](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Scrum/Retrospective.png)
