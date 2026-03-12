@@ -110,7 +110,7 @@
 * Nikki: mn visuals werkend maken in de main zoals de seat hight en de tap marker mijn github dingen readme ready maken
 * Gino: consequenties bij valen oppakken en testen 
 
-### 11-3-2025 09:14
+### 11-3-2026 09:14
 * Bo: Verder met Effects, helpen met art implementen
 * Robin: verder met UI, met focus op het start schem
 * Gui:  Ziek (textures)
@@ -120,7 +120,7 @@
 * Nikki:  visuals er in zetten, layers fixen, navmesh fixen en github
 * Gino: art implementeren, changes maken qua spawnpoints, customer code base opssplitsen, github
 
-### 12-3-2025 09:43
+### 12-3-2026 09:43
 * Bo:  Helpen waar nodig is 
 * Robin: 
 * Gui: textures voor muren/vloer fixen, presentatie
@@ -131,6 +131,7 @@
 * Gino: win/lose screen en github
 
 # Stand Downs
+### 11/2/2026
 * Bo: aan models gewerkt en de trello inelkaar gezet
 * Robin: Modelen aan de bank en tafel. 
 * Gui: Icons getekend voor gerechten en model afgemaakt voor de fries
@@ -284,7 +285,7 @@ Struggles:
 * Gino: De Timer herschreven, bugs gefixt en belastingsaangifte
 Struggles: geen 
 
-### 11-3-2025 15:39
+### 11-3-2026 15:39
 * Bo: Effecten gemaakt, github docu meeting, Github taken
 Struggles: Nah
 * Robin: Start screen afgemaakt en gepushed, hamburger af en gepushed
@@ -302,7 +303,7 @@ Struggles: Github wou NIET pushen wat er gemaakt was.
 * Gino: Flowcharts en Classdiagrams, Start inelkaar geflanst (in unity), git wiki gewerkt
 Struggles: Nah
 
-### 12-3-2025 15:51
+### 12-3-2026 15:51
 * Bo: Effecten gemaakt, in unity dingen gefixt, animaties voor scene, Toaster gemaakt, Pipeline document art gemaakt, 
 Struggles: Stress
 * Robin: Tuto screen, Burger finish, Order balk gefixt, UI, 
