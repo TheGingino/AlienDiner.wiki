@@ -17,10 +17,31 @@
 * Git master merged het.
 
 # Art Pipeline
-*
-*
-*
-*
+* Maak schetsen
+* Maak thumbnails
+* Vraag om feedback bij lead-artist
+* Maak het model in blender
+* Vraag feedback aan lead-artist
+* UV-unwrap het model
+* Rig het model
+* Animeer het model
+* Vraag feedback aan lead-Artist
+* Export het model met animaties
+* Import het model naar substance painter
+* Texture het model volgens de style guide
+* Vraag feedback aan lead-Artist
+* Export de textures 
+* Import het model en textures in unity
+* Zet het model correct in de scene
+* Maar animator voor animaties
+* Maak juiste connecties in animator en maak bools in de animator tab
+* Test of alles correct werkt
+* Zet model met animator in een empty (empty heeft juiste benaming en staat op 0,0,0)
+* Maak prefab van empty
+* Test 
+* Vraag feedback aan lead-Artist
+* Commit en push je changes op eigen branch
+* Git master merged het met develop 
 
 
 
