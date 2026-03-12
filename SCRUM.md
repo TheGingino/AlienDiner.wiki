@@ -1,3 +1,34 @@
+# Sprint Planning
+## Sprint 1
+* Mobile
+* Timer = Day / gerecht (Kiana)
+* 3 gerechten (Juul)
+* 5 klanten (Gino/Nikki)
+* 3 klant types (Gino)
+* Steps to prepare
+
+* Bereiding (Juul)
+* Serving (Nikki)
+* Parking station (Juul)
+
+
+* 3 interactieve punten
+  * Visual feedback
+  * Basis van de UI
+
+## Sprint 2
+
+ * Klanten serveren
+ * Dishes maken
+
+ * Beloning systeem
+ * Consequenties bij falen
+
+ * Start scherm / pauze
+ * UI
+ * Visual feedback
+ * Audio
+
 # Stand ups
 ### 11/02/2026 10:08
 * Bo: Basic alien model
