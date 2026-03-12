@@ -29,6 +29,10 @@
  * Visual feedback
  * Audio
 
+
+# Sprint Refinement?
+
+
 # Stand ups
 ### 11/02/2026 10:08
 * Bo: Basic alien model
