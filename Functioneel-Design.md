@@ -13,17 +13,33 @@
 * Audio
 
 # Timer
+De level duurt 180 seconden(3 minuten) lang om een niet te lange level te maken en om het spel niet te makkelijk te maken, je ziet dat hij naar beneden telt en er gaat tijd van af als een klant het restaurant boos heeft verlaten.
+
+[Animation]("gif van de klanten")
 
 # Gerechten
 
-# Klanten
+# Customer Types
+Dit spel bevat vier soorten klanten die bestaan in het level, ze verschillen door hun uiterlijk en wat ze kunnen doen. We hebben een rood/oranje klant die ongeduldig is, een groene die neutraal gedrag uitstraalt en een paarse klant die juist geduldig is. De ene geeft meer geld dan de ander, maar er is ook een klant die boos weg kan lopen. 
+
+# Customer spawnen
+De klanten spawnen standaard bij de deur en door onze twist spawnt de DriveThrough klant bij het raam waar de drive through zich bevindt. De klanten zijn duidelijk te zien.
+
+# Customer Behavior
+
  
 # Interactieve punten  
 
 # Belonging System
+Door klanten te serveren en ze niet boos weg te sturen kan je geld verdienen en dat verschilt ook per Klant. Er is een klant die snel boos wordt dus die gaat dan ook minder geld geven. Het doel is om ook genoeg klanten te serveren waardoor je het level haalt. Het zou een gevoel moeten geven om meer je best te doen om meer geld te gaan verdienen.
+
+
+# Failure Consequences
+Het is ook belangrijk om negatieve effecten te krijgen tijdens het spelen. Als je de ongeduldige klant lang laat wachten is hij van plan weg te gaan lopen uit het restaurant. en zodra dat gebeurt gaat er tijd van jouw klok en dat lijdt naar een kans dat je het level niet haalt
 
 # UI
+De ui bestaat uit de main menu,Waar je kiest om het spel af te sluiten of om te gaan spelen, door op Play te klikken wordt je naar de level gebracht waar er een Timer UI staat die aftelt naar nul en die visueel ook een stopwatch heeft leeglopen. Daarnaast is er ook een counter voor het hoeveelheid geld dat je hebt verdient en de hoeveelheid klanten die je succesvol hebt geholpen. Als de tijd op is komt er een nieuw scherm naar voren die laat zien of je hebt gewonnen of verloren. Je ziet ook hoeveel geld je hebt verdient en of je de juiste aantal klanten hebt serveert. Daar onder heb je twee knoppen, een is een Retry knop om de level opnieuw te spelen en de andere knop is de Main Menu knop die je terug brengt naar het start scherm
 
 # Mobile
-
+De game moet speelbaar zijn op een Android telefoon waar je kan bewegen door op je scherm te tikken, de klant kan tillen naar een beschikbare stoel en door de Keuken te kunnen gebruiken door op het juiste keuken apparaat te klikken. De knoppen moeten ook functioneel zijn om naar de level te kunnen gaan en om het spel te verlaten
 # Audio 
