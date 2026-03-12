@@ -9,7 +9,20 @@
 
 
 # Enums
-* Use pascal case for enum names and values. You can place public enums outside of a class to make them global. Use a singular noun for the enum name.
+* Use PascalCase for enum names and values. You can place public enums outside of a class to make them global. Use a singular noun for the enum name.
+```
+public CustomerType customerType;
+
+
+public enum CustomerType
+{
+    AVERAGE,
+    ANNOYING,
+    PATIENT,
+    DRIVETHROUGH
+}
+```
+
 
 # Classes
 * PascalCase for classes 
@@ -60,7 +73,7 @@ private IEnumerator CustomerBehavior(float waitTime)
 [SerializeField] private UnityEvent hasFinishedEating;
 [SerializeField] private UnityEvent hasLeftAngry;
 
-### Timer Script
+"Timer Script"
 public static void RegisterCustomer(Customer customer)
     {
         if (_instance != null)
