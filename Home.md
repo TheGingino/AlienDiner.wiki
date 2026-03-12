@@ -311,3 +311,348 @@ Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots 
 Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
 
 ![example](https://user-images.githubusercontent.com/1262745/189135129-34d15823-0311-46b5-a041-f0bbfede9e78.png)
+
+## Character models + temporary textures by Bo
+Voor het spel zijn er minstens 3 klanten nodig en 1 main character. Daarvan heb ik de models en tijdelijke textures gemaakt.
+
+### Main character 
+Dit is de main character. Met deze character speelt de speler en kan de speler klanten bedienen. 
+
+<img width="200" height="350" alt="Screenshot 2026-03-12 224757" src="https://github.com/user-attachments/assets/0087f1bd-05d7-4dcf-b8de-607371bfbcfa" /> <img width="250" height="250" alt="Screenshot 2026-03-12 235636" src="https://github.com/user-attachments/assets/916c7cd2-474d-4d0f-839a-b229dad463d6" />
+
+
+### Neutral klant + Temporary texture
+Deze klant is de basis-type klant. Hij ziet er neutraal uit en gedraagt zich ook zo.
+
+<img width="325" height="355" alt="Screenshot 2026-03-12 224735" src="https://github.com/user-attachments/assets/ecc646d5-b6bc-4126-bb23-56ff8bd861fc" /> <img width="375" height="378" alt="Screenshot 2026-03-12 231345" src="https://github.com/user-attachments/assets/a3c52963-460d-4ef0-b92d-777f7e88970b" /> <img width="250" height="250" alt="Screenshot 2026-03-12 235636" src="https://github.com/user-attachments/assets/916c7cd2-474d-4d0f-839a-b229dad463d6" />
+
+
+
+### Geduldige klant + Temporary texture
+Dit is een klant die langer wacht op hun bestellingen en minder snel boos wordt. Ik heb ronde vormen gebruikt om een vriendelijkere uitstraling te geven.
+
+<img width="325" height="350" alt="Screenshot 2026-03-12 224840" src="https://github.com/user-attachments/assets/28e456ba-149a-469a-bd1a-b37272aa77e2" /> <img width="410" height="406" alt="Screenshot 2026-03-12 231320" src="https://github.com/user-attachments/assets/0b88fcbc-1773-4257-bb9a-93ce7e5e03e9" /> <img width="250" height="250" alt="Screenshot 2026-03-12 235636" src="https://github.com/user-attachments/assets/916c7cd2-474d-4d0f-839a-b229dad463d6" />
+
+
+### Ongeduldige klant + Temporary texture
+Deze klant zal erg snel boos worden en sneller weglopen uit het restaurant. Ik heb hem een driehoekige bouw gegeven en een boos gezicht zodat hij ongeduldigheid uitstraalt.
+
+<img width="325" height="350" alt="Screenshot 2026-03-12 224855" src="https://github.com/user-attachments/assets/9372b681-d83c-4396-a2f9-1dc3cf373c47" /> <img width="448" height="415" alt="Screenshot 2026-03-12 231315" src="https://github.com/user-attachments/assets/09973352-0850-4626-9178-ce1458c00bfd" /> <img width="250" height="250" alt="Screenshot 2026-03-12 235636" src="https://github.com/user-attachments/assets/916c7cd2-474d-4d0f-839a-b229dad463d6" />
+
+
+## Character animations by Bo 
+
+### Walking
+Dit is de alien en de main character die lopen. Het enige verschil tussen de twee is dat de main character een dienblad vast heeft.
+
+![walk_1](https://github.com/user-attachments/assets/f5b2eb2d-1aee-4749-a108-a3e3b2b6808b) ![walk_2](https://github.com/user-attachments/assets/59547995-c824-43b7-9030-453a18ec79d7)
+
+### Sitting down
+Dit is de animatie van het gaan zitten. 
+
+![sit_1](https://github.com/user-attachments/assets/0d2d34a1-caa1-416b-aa21-45fd67c70d11)
+
+### Eating
+Dit is de animatie van de aliens die eten. 
+
+![Eat_1](https://github.com/user-attachments/assets/8051998a-4a3b-44c9-b766-2f1b1dc79b4e)
+
+## Drive through models by Bo
+
+### Drive through window
+Dit is het raam waardoor aliens in een UFO eten kunnen bestellen. 
+
+<img width="300" height="250" alt="Screenshot 2026-03-12 224603" src="https://github.com/user-attachments/assets/4fcf85c0-486f-4259-b46a-18210a889e43" /> <img width="250" height="250" alt="Screenshot 2026-03-12 235737" src="https://github.com/user-attachments/assets/8dd3e395-31fd-43fd-90bf-7aac3f9861e8" />
+
+
+### UFO 
+Dit is het model van de UFO. In dit model zit de alien die bij de drive through besteld. 
+
+<img width="330" height="255" alt="Screenshot 2026-03-12 224134" src="https://github.com/user-attachments/assets/e208f3da-406d-4dd1-8ff3-5b0db649e0ad" /> <img width="330" height="255" alt="Screenshot 2026-03-12 224127" src="https://github.com/user-attachments/assets/b704bb82-00b7-4ca0-942e-92960d7aa292" /> <img width="250" height="250" alt="Screenshot 2026-03-12 235754" src="https://github.com/user-attachments/assets/04170700-f2a1-40e8-92cb-938950f936de" />
+
+
+
+
+## Particle systems by Bo
+
+### Fryer particle system
+Deze particle system laat zien dat je de fryer aan het gebruiken bent.
+
+![fryer particle](https://github.com/user-attachments/assets/f05a75ad-e029-4d7c-9b47-99a079ca84e1)
+
+### Stove particle system
+Deze particle system laat zien dat je de stove aan het gebruiken bent.
+
+![stove particle](https://github.com/user-attachments/assets/bbeb74e8-66e0-4b8a-ab17-a9d5a00b3263)
+
+### Milkshake machine particle system
+Deze particle system laat zien dat je de milkshake machine aan het gebruiken bent.
+
+![milkshake particle](https://github.com/user-attachments/assets/2cef37a2-a2b6-48f5-a717-a21263dd65da)
+
+### Packing station particle system
+Deze particle system laat zien dat je de packing station aan het gebruiken bent.
+
+![servetjes particle](https://github.com/user-attachments/assets/da27f93c-cff9-433e-a590-e1badd16c418)
+
+### Jukebox particle system
+Deze particle system laat zien dat de jukebox aan staat en muziek maakt.
+
+![jukebox particle](https://github.com/user-attachments/assets/b5f5a91a-f138-491f-a22e-9372c0516401)
+
+## Posters 
+Deze posters hangen als decoratie aan de muur van het restaurant.
+
+<img width="500" height="260" alt="image" src="https://github.com/user-attachments/assets/c982db4d-06e3-4d90-90b3-14e4857c1441" />
+
+## UI by Robin
+
+### Start screen
+ Dit word aan de speler laten zien om het spel te laten starten hierbij is de start knop apart gemaakt zodat ze interactable zijn.
+  <img width="960" height="540" alt="StartScreen" src="https://github.com/user-attachments/assets/fb7ec1bc-fdbe-460f-9b2c-d5bbcfab98e9" />
+  <img width="223" height="102" alt="Start" src="https://github.com/user-attachments/assets/98e7ab89-5b2d-49ab-b6e1-6960beaa47d3" />
+
+### Win/Lose Screen UI
+  Hierbij word het scherm gebruikt om aan te geven of de speler het level heeft gehaald of gefaalt
+<img width="263" height="263" alt="Tutorial" src="https://github.com/user-attachments/assets/4a73b349-43ba-49b5-8784-acfec87162c8" />
+<img width="223" height="102" alt="hOME" src="https://github.com/user-attachments/assets/749fb301-f02d-4f94-a75d-87f5b8a867fe" />
+<img width="223" height="102" alt="retry" src="https://github.com/user-attachments/assets/85f87f5e-282d-47b1-a19d-bd2540b4afa5" />
+ 
+### Burger UI
+   Dit word gebruikt voor als de klanten een burger bestellen.
+
+   <img width="299" height="196" alt="Burger" src="https://github.com/user-attachments/assets/f7a9e1ea-cec3-47a1-a666-a85d6bda5045" />
+
+
+
+ ### Fries UI
+   Dit word gebruikt voor als de klanten fries bestellen
+
+   <img width="299" height="196" alt="Friet" src="https://github.com/user-attachments/assets/b8069ef9-f77a-4679-8a75-2e8c697eabf6" />
+
+
+
+### Milkshake UI
+  Dit word gebruikt voor als de klanten een milkshake bestellen
+
+  <img width="299" height="196" alt="Milkshake" src="https://github.com/user-attachments/assets/6bce0a6f-d6af-4de8-b1d7-bd7e12ff00b0" />
+
+
+### Money UI
+  Dit word gebruikt voor als de klanten betalen of betaald hebben zodat het duidelijker voor de player is
+
+  <img width="299" height="196" alt="Money" src="https://github.com/user-attachments/assets/7db0698c-d24c-4765-9983-a0d9247af87f" />
+
+
+### Menu UI
+  Dit word gebruikt om te laten zien dat de klanten bezig zijn met het bedenken van hun orders
+
+  <img width="299" height="196" alt="Ready to order" src="https://github.com/user-attachments/assets/4497ef57-2bf8-498b-b322-95b8f8208c2a" />
+
+### Timer UI
+  Dit word gebruikt om aan de player duidelijk te maken hoelang het level nog duurt
+  Hierbij is de klok verdeelt in 2 aparte layers zodat het makkelijker is voor de developer om de timer werkend te maken en hierbij het in het midden kan zetten
+
+  <img width="244" height="269" alt="UpperLayer_Timer" src="https://github.com/user-attachments/assets/dc44af06-2218-43f6-b6fd-78c6e068beb6" />
+  <img width="163" height="163" alt="Underlayer_Timerpng" src="https://github.com/user-attachments/assets/ace764dd-cea9-41b5-9625-63587387c628" />
+
+## Booth models by Robin
+
+## Ramen/deur models by robin
+
+### Ramen
+
+Hier kun je zien of er een UFO aankomt bij de drive through
+
+### Deur
+
+Hier lopen de customers naar binnen en buiten
+ 
+
+## Food models by Gui
+
+### Fries model
+
+De fries worden gemaakt in de fryer en vervolgens geserveerd aan de klanten
+
+<img width="309" height="331" alt="Screenshot 2026-03-12 234603" src="https://github.com/user-attachments/assets/90469176-265c-439c-a340-210f688746f0" /> <img width="250" height="250" alt="Screenshot 2026-03-12 235507" src="https://github.com/user-attachments/assets/60643cb5-8c34-49c8-8099-847ddf8dcd16" />
+
+
+### Milkshake model
+
+De milkshake wordt gemaakt in de milkshake machine en vervolgens geserveerd aan de klanten
+
+<img width="209" height="347" alt="Screenshot 2026-03-12 234541" src="https://github.com/user-attachments/assets/0649fdfb-3f89-4c18-b1a7-4abce643184d" /> <img width="250" height="250" alt="Screenshot 2026-03-12 235609" src="https://github.com/user-attachments/assets/2480818d-500c-43ab-a78c-8ade2f066e34" />
+
+## Textures by Gui
+
+### Food (Milkshake, Burger, Fries)
+
+texture voor het eten
+
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/d337aa82-dfed-4814-89bd-4acf54e1c6cc" />
+
+### Aliens (main, patient, neutral, impatient)
+
+Texture voor de verschillende alien-types
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/5509faed-795e-4ca6-98ab-3992297adf12" />
+
+### Enviroment 
+
+Texture voor de muren, vloer, deur en ramen
+
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/9e7f77b4-2d90-42a9-a654-043997e8c9b3" />
+
+### Kitchen appliences (fridge, stove, milkshake, fryer)
+
+Texture voor de verschillende stations
+
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/5ce1dde7-a8b8-4120-9cf5-352ab1c37a82" />
+
+### Packingstation
+
+Texture voor het inpakstation
+
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/2bd29aa2-9986-44c1-8bae-2b7a3f1aac7c" />
+
+### Plant
+
+texture voor de kamerplant
+
+<img width="250" height="400" alt="image" src="https://github.com/user-attachments/assets/d1f1458d-1a25-42fe-945b-2cbbf9e68ed0" />
+
+### Bar + Stool
+
+Texture voor  texture voor de bar en stoeltjes
+
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/9e7f77b4-2d90-42a9-a654-043997e8c9b3" /> <img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/5af6efc2-f822-4938-b1cb-af854fa3908d" />
+
+### Jukebox
+
+Texture voor de jukebox die muziek speelt
+
+<img width="300" height="430" alt="image" src="https://github.com/user-attachments/assets/3c5e5277-06bd-4ebd-ac0a-67d87a680b30" />
+
+### Bel
+
+Texture voor het belletje bij de deur
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/35faf5f9-e0d3-4dde-9e98-d2505290c770" />
+
+### Outside props
+
+Texture voor de props die buiten te zien zijn
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/2c3efadc-4a59-4d58-8487-9816b24f3995" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/db8daa94-5655-444b-a7ab-f6ddf2d7f250" /> <img width="400" height="550" alt="image" src="https://github.com/user-attachments/assets/f946a003-09dc-4a79-b900-2b1135ea741c" />
+
+### Dirty dishes + money 
+
+Texture voor Dirty dishes + money
+
+<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/96aae27e-7fad-4859-bead-316c8b4194f3" />
+
+### UFO 
+
+Texture voor UFO
+
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/3177c4c0-e3cd-41db-a37d-fd6779fc0015" />
+
+
+
+## Blockout by Min
+
+Robin had een paar schetsen gemaakt van layouts van een diner. De gekozen layout daarvan heb ik snel een blockout van gemaakt en goed opgelet op scale. Ik heb me goed aan de schets gehouden.
+
+<img width="650" height="324" alt="Blockout" src="https://github.com/user-attachments/assets/7b919c64-7b48-4e4a-9d79-c0b22a22d2ec" />
+
+## Keuken Instrumenten by Min
+In het begin had ik Robin de keuze gegeven tussen de diner en de keuken kant. Het maakte mij niet uit en Robin koos voor de diner kant dus ik dee de keuken kant. Dat houd in: Koelkast, fornuis, frituur, milkshame machine, werkbank 1 en 2, drive through packing station, bar vloer, bar, barstoel. We moeten alles aan een 1950 retero thema houden.
+
+### Koelkast
+Ik begon met het koelkast model. Mid priority voor de keuken, heeft geen interactie met de speler of customer. 
+
+<img width="650" height="324" alt="Koelkast" src="https://github.com/user-attachments/assets/a32ebbcf-867d-4e64-9666-9b920c9bd6ee" />
+
+### Fornuis
+Na de koelkast ben ik begonnen met de high priority models. Je kan er mee interacten als speler want daar kook je de burger. 
+
+<img width="650" height="324" alt="Fornuis" src="https://github.com/user-attachments/assets/19471a64-cf1f-4fab-b93f-9dc185753bd5" />
+
+### Frituur
+Met dit model kan de speler interacten want daar maak je de frietjes.
+
+<img width="650" height="324" alt="Frituur" src="https://github.com/user-attachments/assets/2068b2b6-f321-4ad9-8de5-83f38921e49e" />
+
+### Milkshake Machine
+Met dit model kan de speler interacten want daar maak je de milkshake.
+
+<img width="650" height="324" alt="Milkshake machine" src="https://github.com/user-attachments/assets/23408433-2b78-4a9b-9b2b-0c7d3eb085a1" />
+
+### Werkbank 1 en 2
+Naast de interactable modellen heb ik meer surfaces nodig. Op werkbank 1 staat de milkshake machine en op werkbank 2 staat de drive through packing station.
+
+<img width="650" height="324" alt="Werkbank 1" src="https://github.com/user-attachments/assets/656d4a15-57fa-41c7-a168-e313674f3d75" />
+<img width="650" height="324" alt="Werkbank 2" src="https://github.com/user-attachments/assets/3907cb52-f4f5-42ce-93ec-08cecfcf50ca" />
+
+### Drive through packing station
+Wij hadden als twist een drive through. Dus er moest ook een packing station waar de speler het eten moet inpakken. Met dit model kan de speler interacten want daar pak je het eten in. 
+
+<img width="650" height="324" alt="Packing station" src="https://github.com/user-attachments/assets/bfee8eee-a798-4d98-be76-a58e31c5dfe2" />
+
+### Bar vloer, Bar en de Barstoel
+Je hebt een klein opstapje in de vloer om de area van de keuken en diner area uit elkaar te houden. Daarnaast moest de bar en de barstoelen. De customer kan interacten om daar te zitten en eten.
+
+<img width="650" height="324" alt="Bar, vloer en barstoel" src="https://github.com/user-attachments/assets/3791b87d-987c-4145-b8e0-e390cea446ac" />
+
+## Props by Min
+Daarnaast had ik nog 1,5 weken over nadat ik de blockout en keuken allemaal af had had ik ook een paar props gedaan voor de diner kant. 
+
+### Burger
+We hebben 3 gerechten. Ik heb de burger gekozen. Het is een hersen burger met een plakje kaas.
+
+<img width="650" height="324" alt="Burger" src="https://github.com/user-attachments/assets/46abb109-ac86-4104-ae0d-eae162677469" />
+
+### Dirty dishes + geld
+Als de customer klaar is met eten dan lopen ze weg. Ze laten dan wel een vies bord met geld achter.
+
+<img width="750" height="324" alt="Bord met geld" src="https://github.com/user-attachments/assets/35999666-76d1-49a5-bd18-10021f2faee1" />
+
+### Prullenbak 
+Als je eten heb gemaakt wat verkeerd is/ niet het goede gerecht dan kan je het hier weg gooien. Met dit model kan de speler interacten want je kan gerechten weggooien.
+
+<img width="650" height="324" alt="Prullenbak" src="https://github.com/user-attachments/assets/2001b8d9-1c23-40f5-88b9-bb03f9544f36" />
+
+### Juke box
+Decoratief model waar de background music uit komt.
+
+<img width="650" height="324" alt="Juke box" src="https://github.com/user-attachments/assets/0ba67e87-cb3b-45e7-a2a3-7bb291b9a94e" />
+
+### Deur bell
+Decoratief model wat ringt als er een customer binnen komt.
+
+<img width="650" height="324" alt="Deur bel" src="https://github.com/user-attachments/assets/a9870bc4-b6da-48d1-9de3-4ebd15c48388" />
+
+## Outside Environmnet by Min
+Ik was snel klaar met de props dus op het laatst wist ik even niet meer wat ik zou doen. Niet voor lang want Bo had me verteld dat er ook nog een outside environment worden zouden gemodeld. Dus ik heb zelf designs gemaakt wat een beetje Alien environment is.
+
+### Boom
+Decoratief model. Ik had een paar bloem en planten modellen gemaakt. Ik heb dan een boomstam gemaakt en alles een beetje geprobeerd welke compositie het best past. 
+
+<img width="650" height="324" alt="Boom" src="https://github.com/user-attachments/assets/8c8ac493-212b-41ca-9c03-3f928fcaf398" />
+
+### Struik
+Decoratief model. Ik had een paar bloem en planten modellen gemaakt. Ik heb dan een boomstam gemaakt en alles een beetje geprobeerd welke compositie het best past.   
+
+<img width="650" height="324" alt="Struik" src="https://github.com/user-attachments/assets/d2c1d13f-1239-450b-b5a0-4d9987916213" />
+
+### Stenen
+Decoratief model. Ik heb beide ronde en vierkante stenen geprobeerd. Ik heb gekozen voor de vierkante stenen.
+
+<img width="850" height="324" alt="Stenen" src="https://github.com/user-attachments/assets/726ca362-c4db-47fd-8bd5-d4b756ef96a7" />
+
+### Eiland
+Heel erg simpel model als de grond voor de scene.
+
+<img width="650" height="324" alt="Eiland" src="https://github.com/user-attachments/assets/5a5b98b5-55e6-4548-b9ec-1d2949f25a2d" />
