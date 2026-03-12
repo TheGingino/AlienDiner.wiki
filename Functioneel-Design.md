@@ -1,8 +1,8 @@
 # Vereisingen 
 * Timer 
-* Dishes
 * Customers
 * Customer Types
+* Dishes
 * Steps to prepare
 * Interactive Points
 * Reward System
@@ -15,9 +15,7 @@
 # Timer
 De level duurt 180 seconden(3 minuten) lang om een niet te lange level te maken en om het spel niet te makkelijk te maken, je ziet dat hij naar beneden telt en er gaat tijd van af als een klant het restaurant boos heeft verlaten.
 
-[Animation]("gif van de klanten")
-
-# Gerechten
+[Animation]("gif van timer die af gaat")
 
 # Customer Types
 Dit spel bevat vier soorten klanten die bestaan in het level, ze verschillen door hun uiterlijk en wat ze kunnen doen. We hebben een rood/oranje klant die ongeduldig is, een groene die neutraal gedrag uitstraalt en een paarse klant die juist geduldig is. De ene geeft meer geld dan de ander, maar er is ook een klant die boos weg kan lopen. 
@@ -26,13 +24,14 @@ Dit spel bevat vier soorten klanten die bestaan in het level, ze verschillen doo
 De klanten spawnen standaard bij de deur en door onze twist spawnt de DriveThrough klant bij het raam waar de drive through zich bevindt. De klanten zijn duidelijk te zien.
 
 # Customer Behavior
-
+De soorten klanten gedragen zich op verschillende manieren. DriveThrough klant wacht tot hij zijn eten krijgt en gaat weer weg. Alle klanten die een plek hebben gekregen laten zien aan je wat ze willen en zodra ze het eten krijgen gaan ze het op eten. Als ze klaar zijn met eten, bewegen ze weer naar de uitgang en zijn dan niet meer te zien, maar als er nog geen plek is gegeven aan de ongeduldige klant loopt hij weg en zit daar negatieven aan.
  
+# Gerechten
+
 # Interactieve punten  
 
 # Belonging System
 Door klanten te serveren en ze niet boos weg te sturen kan je geld verdienen en dat verschilt ook per Klant. Er is een klant die snel boos wordt dus die gaat dan ook minder geld geven. Het doel is om ook genoeg klanten te serveren waardoor je het level haalt. Het zou een gevoel moeten geven om meer je best te doen om meer geld te gaan verdienen.
-
 
 # Failure Consequences
 Het is ook belangrijk om negatieve effecten te krijgen tijdens het spelen. Als je de ongeduldige klant lang laat wachten is hij van plan weg te gaan lopen uit het restaurant. en zodra dat gebeurt gaat er tijd van jouw klok en dat lijdt naar een kans dat je het level niet haalt
@@ -42,4 +41,5 @@ De ui bestaat uit de main menu,Waar je kiest om het spel af te sluiten of om te 
 
 # Mobile
 De game moet speelbaar zijn op een Android telefoon waar je kan bewegen door op je scherm te tikken, de klant kan tillen naar een beschikbare stoel en door de Keuken te kunnen gebruiken door op het juiste keuken apparaat te klikken. De knoppen moeten ook functioneel zijn om naar de level te kunnen gaan en om het spel te verlaten
+
 # Audio 
