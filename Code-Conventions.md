@@ -2,10 +2,11 @@
 * Use camelCase for variables
 * Prefix underscores for private variables
 ## Examples
-1. _clockTimer
-2. elapsedTime
-3. countdownText
-(Turn this into a codeblock)
+```
+ private var _clockTimer
+ elapsedTime
+ [SerializeField] private TextMeshProUGUI countdownText
+```
 
 
 # Enums
@@ -14,12 +15,24 @@
 # Classes
 * PascalCase for classes 
 * Prefix interface names with a capital “I”
-(Put a codeblock here) 
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
 
 # Functions
 * PascalCase for Functions 
 * Use camelCase for parameters.
 * Methods returning bool should ask questions.
-(Put a Codeblock here) 
-
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
 # Events
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
