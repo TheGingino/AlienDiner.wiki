@@ -48,7 +48,7 @@
 
 # SCRUMMMMMMM
 ## Sprint Duration
-We operate on three-week sprint cycles. This timeframe allows us to:
+We operate on two-week sprint cycles. This timeframe allows us to:
 
 * Properly scope and plan features
 * Develop, test, and refine implementations
@@ -68,5 +68,5 @@ At the beginning of each sprint:
 ## Daily Workflow
 Our daily work cadence follows the structure outlined in the SCRUM section:
 
-Morning stand-up at 09:15
-Afternoon stand-down at 15:45
+* Morning stand-up at 09:15
+* Afternoon stand-down at 15:45
