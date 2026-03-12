@@ -20,6 +20,8 @@ De game bevat meerdere mechanics die hier behandeld worden.
 ### Customer Dragging
 ### Customer Seating
 ### 
+### 
+### 
 
 
 
