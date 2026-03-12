@@ -29,20 +29,20 @@
 ## Sprint Duration
 We operate on three-week sprint cycles. This timeframe allows us to:
 
-Properly scope and plan features
-Develop, test, and refine implementations
-Collect meaningful feedback
-Make necessary adjustments before delivery
+* Properly scope and plan features
+* Develop, test, and refine implementations
+* Collect meaningful feedback
+* Make necessary adjustments before delivery
 
 ## Sprint Planning
 At the beginning of each sprint:
 
-The Scrum Master leads a planning session
-The Product Owner clarifies priorities based on client requirements
-The team collectively reviews and selects user stories for the sprint
-Stories are broken down into specific tasks
-Work is assigned based on team member capacity and expertise
-Sprint goals are defined and documented in Codecks
+* The Scrum Master leads a planning session
+* The Product Owner clarifies priorities based on client requirements
+* The team collectively reviews and selects user stories for the sprint
+* Stories are broken down into specific tasks
+* Work is assigned based on team member capacity and expertise
+* Sprint goals are defined and documented in Codecks
 
 ## Daily Workflow
 Our daily work cadence follows the structure outlined in the SCRUM section:
