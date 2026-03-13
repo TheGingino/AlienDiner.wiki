@@ -50,7 +50,7 @@
 ## Sprint Duration
 We operate on two-week sprint cycles. This timeframe allows us to:
 
-* Properly scope and plan features
+* Properly scope and plan featuren
 * Develop, test, and refine implementations
 * Collect meaningful feedback
 * Make necessary adjustments before delivery
