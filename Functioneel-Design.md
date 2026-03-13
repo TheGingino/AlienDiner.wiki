@@ -56,4 +56,4 @@ De ui bestaat uit de main menu,Waar je kiest om het spel af te sluiten of om te 
 De game moet speelbaar zijn op een Android telefoon waar je kan bewegen door op je scherm te tikken, de klant kan tillen naar een beschikbare stoel en door de Keuken te kunnen gebruiken door op het juiste keuken apparaat te klikken. De knoppen moeten ook functioneel zijn om naar de level te kunnen gaan en om het spel te verlaten
 
 # Audio 
-De game moet audio hebben zodat je gewoon simpelweg kan weten wat je doet in de game. De audio moet verschillen en direct zijn over wat je aan het doen bent en wat er gebeurt. Zoals de player die loopt, want die moet een audio afspelen wanneer hij aan het lopen is 
+De game moet audio hebben zodat je gewoon simpelweg kan weten wat je doet in de game. De audio moet verschillen en direct zijn over wat je aan het doen bent en wat er gebeurt. Zoals de player die loopt, want die moet een audio afspelen wanneer hij aan het lopen is.
