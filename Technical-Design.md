@@ -25,7 +25,7 @@ Wanneer de drag eindigt schiet er een ray op de tableLayer. De Table kijkt dan w
 
 Voor visuele feedback schaalt de klant groter tijdens het slepen via een coroutine in CustomerVisualFeedback die de schaal soepel interpoleert met Lerp. Daarnaast lichten vrije stoelen op terwijl je over ze sleept. De SeatHoverManager schiet elke frame een ray op de seatLayer en toont of verbergt de highlight van de SeatHighLight via Show en Hide. Bezette stoelen worden overgeslagen via IsSeatOccupied in de Table.
  
-###Customer Seating
+### Customer Seating
 Wanneer de drag eindigt schiet er een ray op de tableLayer. De Table kijkt dan welke vrije stoel het dichtst bij het loslaat-punt ligt door de afstand te berekenen met sqrMagnitude en zet de klant daar neer via SnapToSeat. Als er geen vrije stoel is of de ray niets raakt, keert de klant terug naar zijn originele positie via ReturnToOrigin.
 
 In SnapToSeat wordt de klant op de stoelpositie geplaatst en naar de tafel gedraaid met LookRotation. De "Sit" animatie wordt aangezet en de bool canBeDragged wordt op false gezet zodat de klant niet opnieuw gesleept kan worden. Ook wordt een UnityEvent hasBeenSeated aangeroepen zodat andere systemen kunnen reageren op het plaatsnemen.
