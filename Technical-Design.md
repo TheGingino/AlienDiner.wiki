@@ -20,12 +20,83 @@ Voor de visuele feedback bij het tikken heb ik een object pool aangemaakt voor d
 
 ![MovementGif](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Nikki/PlayerMovement.gif)
 
+## classDiagram - PlayerMovement
+
+```mermaid
+classDiagram
+    class PlayerMovement {
+        -NavMeshAgent _agent
+        -Camera _camera
+        -LayerMask groundLayer
+        -TapMarkerPool _tapMarkerPool
+        -Animator _animator
+        -MoveToPosision(screenPosition)
+        -MoveToTarget(target, OnArrive)
+        -CheckArrival(target, OnArrive)
+        +LockPlayerMovement(enabled)
+        +MoveToInteraction(station)
+        +MoveToTable(servepoint, tableTransform)
+    }
+
+    class TapMarkerPool {
+        -GameObject tapMarkerPrefab
+        -int poolSize
+        -Queue~GameObject~ _pool
+        +GetMarker() GameObject
+    }
+
+    class TapMarker {
+        -float lifetime
+        -AnimationCurve scaleCurve
+        -float timer
+    }
+
+    class InteractableObject {
+        +Transform InteractionWaypoint
+    }
+
+    class PlayerInteraction {
+        +StartInteraction(station)
+        +TryServeCustomersAtTable(tableTransform)
+    }
+
+    PlayerMovement --> TapMarkerPool : gebruikt
+    PlayerMovement --> InteractableObject : raycasts en negeert
+    PlayerMovement --> PlayerInteraction : triggert via callback
+    TapMarkerPool --> TapMarker : beheert pool van
+```
+
 ### Customer Dragging
 Om klanten naar een tafel te slepen heb ik een CustomerDragManager gemaakt die de input afhandelt. Bij het beginnen van een drag schiet er een ray vanuit de camera op de customerLayer. Als de klant gesleept mag worden, wordt hij opgeslagen als de actieve draggedCustomer. Tijdens het slepen wordt de positie van de klant elke frame geupdate via SetDraggedPosition, waarbij de klant iets omhoog gehouden wordt zodat hij niet door de grond gaat.
 
 Wanneer de drag eindigt schiet er een ray op de tableLayer. De Table kijkt dan welke vrije stoel het dichtst bij het loslaat-punt ligt via sqrMagnitude en zet de klant daar neer via SnapToSeat. Als er geen vrije stoel is of de ray niets raakt, keert de klant terug naar zijn originele positie via ReturnToOrigin. In SnapToSeat wordt de klant ook naar de tafel gedraaid met LookRotation en wordt de Sit-animatie aangezet.
 
 Voor visuele feedback schaalt de klant groter tijdens het slepen via een coroutine in CustomerVisualFeedback die de schaal soepel interpoleert met Lerp. Daarnaast lichten vrije stoelen op terwijl je over ze sleept. De SeatHoverManager schiet elke frame een ray op de seatLayer en toont of verbergt de highlight van de SeatHighLight via Show en Hide. Bezette stoelen worden overgeslagen via IsSeatOccupied in de Table.
+
+![customerDrag gif](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Nikki/CustomerDrag.gif)
+
+## Flowchart — CustomerDrag
+```mermaid
+flowchart TD
+    A([Speler klikt / tikt]) --> B[Raycast op CustomerLayer]
+    B --> C{Customer geraakt?}
+    C -- Nee --> Z([Negeer invoer])
+    C -- Ja --> D{CanBeDragged?}
+    D -- Nee --> Z
+    D -- Ja --> E[_draggedCustomer instellen\nOnDragStart schaalanimatie]
+
+    E --> F[Speler beweegt vinger / muis]
+    F --> G[Raycast op GroundLayer]
+    G --> H[SetDraggedPosition\nmet hoogte offset]
+    H --> I[SeatHoverManager.UpdateHover]
+    I --> J{Vrije stoel geraakt?}
+    J -- Ja --> K[SeatHighLight.Show]
+    J -- Nee --> L[SeatHighLight.Hide]
+    H --> F
+
+    F --> M([Speler laat los])
+    M --> N[OnDragEnd animatie\nClearHighLight\n_draggedCustomer = null]
+```
  
 ### Customer Seating
 Wanneer de drag eindigt schiet er een ray op de tableLayer. De Table kijkt dan welke vrije stoel het dichtst bij het loslaat-punt ligt door de afstand te berekenen met sqrMagnitude en zet de klant daar neer via SnapToSeat. Als er geen vrije stoel is of de ray niets raakt, keert de klant terug naar zijn originele positie via ReturnToOrigin.
@@ -36,6 +107,56 @@ Als een klant de stoel verlaat via LeaveSeat wordt de stoel vrijgegeven in de Ta
 
 ![SeatingGif](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Nikki/CustomerSeating.gif)
 
+## Flowchart — CustomerSeating
+```mermaid
+flowchart TD
+    A([Speler laat customer los]) --> B[Raycast op TableLayer]
+    B --> C{Tafel geraakt?}
+    C -- Nee --> D[ReturnToOrigin]
+    C -- Ja --> E{HasFreeSeat?}
+    E -- Nee --> D
+    E -- Ja --> F[TrySeatCustomer\ndichtstbijzijnde vrije stoel]
+    F --> G{Stoel gevonden?}
+    G -- Nee --> D
+    G -- Ja --> H[occupied = true\nSnapToSeat]
+    H --> I[Draai naar tafel\nSit animatie aan\ncanBeDragged = false\nhasBeenSeated.Invoke]
+
+    I --> J([Customer verlaat stoel])
+    J --> K[LeaveSeat]
+    K --> L[FreeSeat in Table\nSit animatie uit\nreferenties leeg]
+```
+
+---
+
+## Class Diagram — CustomerSeating
+```mermaid
+classDiagram
+    class CustomerSeating {
+        -Transform _currentSeat
+        -Table _currentTable
+        -Vector3 _originPosition
+        -bool _canBeDragged
+        +bool IsSeated
+        +UnityEvent hasBeenSeated
+        +CanBeDragged() bool
+        +SetDraggedPosition(pos)
+        +SnapToSeat(seat, table)
+        +ReturnToOrigin()
+        +LeaveSeat()
+    }
+
+    class Table {
+        -List~Transform~ seats
+        -bool[] _occupied
+        +HasFreeSeat() bool
+        +TrySeatCustomer(customer, dropPosition) bool
+        +IsSeatOccupied(seat) bool
+        +FreeSeat(seat)
+    }
+
+    CustomerSeating --> Table : FreeSeat bij vertrek
+    Table --> CustomerSeating : SnapToSeat bij plaatsen
+```
 
 ### Customer Types
 Door verschillende soorten klanten te willen hebben, heb ik besloten een Scriptable Object class te maken waar de standaard data in wordt gegeven voor hoeveel geld ze geven en wat voor soort ze zijn met een enum daar binnen. 
