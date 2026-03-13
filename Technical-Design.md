@@ -344,6 +344,9 @@ Ik vond het onnodig om meerdere screens last minute te maken dus ik besloot dyna
 
 ![gif](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Gino/LevelEnded.gif)
 
+### Game Audio
+Volgens het document moesten wij voor vrijwel alle features en objects zoals de fryers maar ook dingen zoals muziek van de main menu en in het level zelf. het lastigste hierbij was eerlijk gezegd het vinden van audio die ook een beetje bij de game passen. Daarnaast kwa het implementeren was het lastigste om de audio te linken binnen in de customer om de correcte audio af te spelen voor wanneer de Customer eet. Ook wel gezegd als het eet audio afspelen wanneer ze eten en niet de milkshake drinken. Maar dit was simpel opgelost door een switch case te gebruiken en het te linken tot de correcte sfx.
+
 # 4. Game Builds
 Er zijn sinds sprint 2 dagelijks sprints gemaakt door Gino en worden vervolgens op een beschikbare Android telefoon gezet
 
