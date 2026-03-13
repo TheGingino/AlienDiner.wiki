@@ -17,7 +17,7 @@
 # Timer
 De level duurt 180 seconden(3 minuten) lang om een niet te lange level te maken en om het spel niet te makkelijk te maken, je ziet dat hij naar beneden telt en er gaat tijd van af als een klant het restaurant boos heeft verlaten.
 
-![Animation](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Gino/TimerUI.gif)
+![Animation](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Gino/CustomerLeavesAngry.gif)
 
 # Customer Types
 Dit spel bevat vier soorten klanten die bestaan in het level, ze verschillen door hun uiterlijk en wat ze kunnen doen. We hebben een rood/oranje klant die ongeduldig is, een groene die neutraal gedrag uitstraalt en een paarse klant die juist geduldig is. De ene geeft meer geld dan de ander, maar er is ook een klant die boos weg kan lopen. 
