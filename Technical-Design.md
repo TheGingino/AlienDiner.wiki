@@ -36,14 +36,95 @@ Als een klant de stoel verlaat via LeaveSeat wordt de stoel vrijgegeven in de Ta
 ### Customer Types
 Door verschillende soorten klanten te willen hebben, heb ik besloten een Scriptable Object class te maken waar de standaard data in wordt gegeven voor hoeveel geld ze geven en wat voor soort ze zijn met een enum daar binnen. 
 
+```mermaid
+classDiagram
+    class CustomerSO {
+        +CustomerType customerType
+        +GameObject customerPrefab
+        +float customerTimer
+        +float customerFoodTimer
+        +int customerMoney
+        -OnEnable()
+    }
+
+    class CustomerType {
+        <<enumeration>>
+        AVERAGE
+        ANNOYING
+        PATIENT
+        DRIVETHROUGH
+    }
+    CustomerSO --> CustomerType : uses
+```
+
 ### Customer Spawning
 Om de verschillende klanten te laten spawnen heb ik een array gemaakt voor de normale klanten en een variabel voor de Drive Through klant en een Random.Range in de for loop geschreven waardoor hij random een index uit de Array pakt en die spawnt hij dan in. Door de soorten klanten aan te geven heb ik in de Customer script de juiste Scriptable Object gelinkt aan de modellen en die toegevoegd aan de array of variabel.
 
 ### Customer Behavior
 De kriteria was om ook verschillen te hebben in het gedrag van de klanten, naast dat ze verschillende hoeveelheden geld aan je geven is er ook de ongeduldige klant die de Diner verlaat als hij niet naar zijn tafel wordt gesleept. De geduldige klant en de neutrale klant doen niks verschillends naast dat ik in hun SO een switch case heb gezet om voor elke soort een andere waarde te geven voor het geld en een potentiele timer om weg te gaan.
-### mermaid chart
 ```mermaid
+flowchart TD
+    A([Customer Spawned]) --> B[Start]
+    B --> C[Find WaypointToLeave\nFind Slider\nGet Animator\nRegister with Timer]
+    C --> D{Update Loop}
+
+    D -->|State == HUNGRY\n& coroutine not started| E[StartCoroutine CustomerState\nSet _hasCoroutineStarted = true]
+    D -->|Otherwise| D
+
+    E --> F{Check customerType}
+    F -->|ANNOYING| G[AnnoyingCustomer]
+    F -->|AVERAGE| H[NormalCustomer]
+    F -->|PATIENT| I[PatientCustomer]
+
+    G & H & I --> J[CustomerBehavior Loop\nwaitTime > 0]
+
+    J --> K[DecreaseSliderValue]
+    K --> L{hasBeenServed?}
+
+    L -->|Yes| M[Animator: Sit = true\nState = SERVED\nBreak loop]
+    L -->|No| N[waitTime -= deltaTime]
+    N --> J
+
+    J -->|waitTime <= 0| O{!hasBeenServed\n& slider <= 0\n& ANNOYING type?}
+    O -->|Yes| P[State = LEAVING\nSet angry waypoints\nInvoke hasLeftAngry]
+    O -->|No| Q([End - Customer stays idle])
+
+    P --> R[LeaveRestaurant\nStartCoroutine MoveToExit]
+
+    M --> S[ServeFood called externally]
+    S --> T[hasBeenServed = true\nState = SERVED\nHide orderImage\nStartCoroutine EatThenLeave]
+
+    T --> U[Wait 5 seconds]
+    U --> V[State = LEAVING\nSet normal waypoints\nDropMoney\nLeaveRestaurant]
+    V --> R
+
+    R --> W[Animator: Walk = true]
+    W --> X{Reached all\nwaypoints?}
+    X -->|No| Y[MoveTowards next waypoint\nRotate towards waypoint]
+    Y --> X
+    X -->|Yes| Z[Animator: Walk = false]
+    Z --> AA([Destroy gameObject])
+
+    style A fill:#4CAF50,color:#fff
+    style AA fill:#f44336,color:#fff
+    style Q fill:#9E9E9E,color:#fff
+    style M fill:#2196F3,color:#fff
+    style P fill:#FF9800,color:#fff
+    style V fill:#9C27B0,color:#fff
 ```
+
+### Class Diagram voor de Waypoints:
+
+```mermaid
+classDiagram
+    class WaypointToLeave {
+        +GameObject[] waypointToLeave
+        +GameObject[] insideWaypointToLeave
+        +GameObject[] driveThroughWaypointToLeave
+    }
+
+```
+
 ### Serving Customers
 eten naar de klant brengen
 
@@ -59,12 +140,12 @@ De Timer is een belangrijke feature en moesten ook connecties bij zitten met and
 ### Failure Consequences
 Ik wist eerst niet hoe ik dit zou gaan doen of wat er ging gebeuren, dus na een brainstorm sessie en gekeken hebben naar het originele spel kozen we er voor om tijd weg te halen als de klant de Diner boos weg zou gaan. Dit gebeurt door om een functie op te roepen via een Unity Event staat die in de Timer script beschikbaar is
 
-![gif]()
+![gif](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Gino/CustomerLeavesAngry.gif)
 
 ### Win Lose Screen
 Ik vond het onnodig om meerdere screens last minute te maken dus ik besloot dynamisch te werken en de Status text te veranderen op basis van een check of je uberhaupt wel de voldoende hoeveelheid klanten hebt geserveerd en daardoor staat er via 1 scherm of je hebt gewonnen of hebt verloren met je geld en geserveerde klanten
 
-![gif]()
+![gif](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Gino/LevelEnded.gif)
 
 # 4. Game Builds
 Er zijn sinds sprint 2 dagelijks sprints gemaakt door Gino en worden vervolgens op een beschikbare Android telefoon gezet
