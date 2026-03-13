@@ -281,13 +281,168 @@ classDiagram
 ```
 
 ### Serving Customers
-eten naar de klant brengen
+Als de speler het juiste gerecht gekozen heeft kan hij dit naar de klant brengen door op de tafel te klikken 
 
-### Packing Station
-eten voor de drive through klanten
+```mermaid
 
+flowchart TD
+
+A[Player Clicks Table] --> B[TableClickHandler OnMouseDown]
+
+B --> C{Player Is Busy}
+
+C -->|Yes| D[Return]
+C -->|No| E{Player Holding Dish}
+
+E -->|No| D
+E -->|Yes| F[MoveToTable Called]
+
+F --> G[PlayerMovement MoveToTarget]
+
+G --> H[NavMeshAgent Moves To Serve Point]
+
+H --> I{Player Arrived}
+
+I -->|Yes| J[TryServeCustomersAtTable]
+
+J --> K{Player Holding Dish}
+
+K -->|No| D
+
+K -->|Yes| L[Search Nearby Customers]
+
+L --> M{Customer Waiting For Dish}
+
+M -->|Yes| N[ServeFood Called]
+N --> O[ClearDish]
+O --> P[Unlock Player Movement]
+P --> Q[End]
+
+M -->|No| R{DriveThrough Waiting}
+
+R -->|Yes| S[ServeFood Called]
+S --> O
+
+R -->|No| P
+
+```
+
+```mermaid
+classDiagram
+
+class TableClickHandler{
++OnMouseDown()
+}
+
+class PlayerMovement{
++MoveToTable()
++MoveToTarget()
++LockPlayerMovement()
+}
+
+class PlayerInteraction{
++TryServeCustomersAtTable()
++IsHoldingDish
++IsBusy
+}
+
+class Customer{
++IsWaitingFor()
++ServeFood()
+}
+
+class DriveThroughCustomer{
++IsWaitingFor()
++ServeFood()
+}
+
+TableClickHandler --> PlayerMovement : moves player
+TableClickHandler --> PlayerInteraction : checks state
+PlayerMovement --> PlayerInteraction : triggers serving
+PlayerInteraction --> Customer : serves
+PlayerInteraction --> DriveThroughCustomer : serves
+
+```
 ### Dishes stations
-diverse varianten
+De klant kan 3 verschillende type gerechten bestellen. Dat gaat zo in zijn werk
+
+```mermaid
+
+flowchart TD
+
+A[Game Starts] --> B[Awake Called]
+
+B --> C[Find Customer In Parent]
+C --> D[Find DriveThroughCustomer On Object]
+
+D --> E[Waiting For Order Event]
+
+E --> F[OrderFood Called By Event]
+
+F --> G{Already Ordered}
+
+G -->|Yes| H[Return]
+G -->|No| I{Orderable Dishes Available}
+
+I -->|No| H
+I -->|Yes| J[Pick Random Dish]
+
+J --> K{Customer Or DriveThrough}
+
+K -->|Customer| L[Set Desired Dish On Customer]
+K -->|DriveThrough| M[Set Desired Dish On DriveThroughCustomer]
+
+L --> N[Invoke Food Ordered Event]
+M --> N
+
+N --> O[Set HasOrdered True]
+
+O --> P[Waiting For Player]
+
+P --> Q{Player Enters Trigger}
+
+Q -->|Yes| R[Invoke Food Served Event]
+
+R --> S[End]
+
+```
+```mermaid
+
+classDiagram
+
+class OrderingFood{
+-Customer customer
+-DriveThroughCustomer driveThroughCustomer
+-bool hasOrdered
+-DishType orderableDishes
+
++OrderFood()
++Awake()
++OnTriggerEnter()
+}
+
+class Customer{
++SetDesiredDish(DishType dish)
+}
+
+class DriveThroughCustomer{
++SetDesiredDish(DishType dish)
+}
+
+class DishType{
+<<enumeration>>
+}
+
+class UnityEvent{
+<<event>>
+}
+
+OrderingFood --> Customer : sets order
+OrderingFood --> DriveThroughCustomer : sets order
+OrderingFood --> DishType : selects
+OrderingFood --> UnityEvent : invokes
+
+```
 
 ### Timer
 De Timer is een belangrijke feature en moesten ook connecties bij zitten met andere scripts dus daar heb ik Unity Events gebruikt om functies op te roepen in een ander script zodat er ook tijd van gaat
