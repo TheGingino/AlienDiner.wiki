@@ -185,6 +185,36 @@ classDiagram
 ### Customer Spawning
 Om de verschillende klanten te laten spawnen heb ik een array gemaakt voor de normale klanten en een variabel voor de Drive Through klant en een Random.Range in de for loop geschreven waardoor hij random een index uit de Array pakt en die spawnt hij dan in. Door de soorten klanten aan te geven heb ik in de Customer script de juiste Scriptable Object gelinkt aan de modellen en die toegevoegd aan de array of variabel.
 
+```mermaid
+---
+config:
+  layout: elk
+---
+flowchart TD
+    A([Start]) --> B{customerSO empty?}
+    B -->|Yes| C[GetComponentsInChildren]
+    B -->|No| D[Update Loop]
+    C --> D
+
+    D --> E[spawnTimer += deltaTime]
+    E --> F{spawnTimer >= spawnInterval?}
+    F -->|No| D
+    F -->|Yes| G[SpawnCustomer\nSpawnDriveThrough\nReset spawnTimer]
+    G --> D
+
+    G --> H{customerSO valid?}
+    H -->|No| I([Skip])
+    H -->|Yes| J[Random index\nInstantiate Customer at spawnPoint]
+
+    G --> K{spawnDriveThrough == true?}
+    K -->|No| L([Skip])
+    K -->|Yes| M[Instantiate DriveThroughCustomer\nat driveThroughSpawnPoint]
+
+    style A fill:#4CAF50,color:#fff
+    style I fill:#9E9E9E,color:#fff
+    style L fill:#9E9E9E,color:#fff
+```
+
 ### Customer Behavior
 De kriteria was om ook verschillen te hebben in het gedrag van de klanten, naast dat ze verschillende hoeveelheden geld aan je geven is er ook de ongeduldige klant die de Diner verlaat als hij niet naar zijn tafel wordt gesleept. De geduldige klant en de neutrale klant doen niks verschillends naast dat ik in hun SO een switch case heb gezet om voor elke soort een andere waarde te geven voor het geld en een potentiele timer om weg te gaan.
 ```mermaid
@@ -261,6 +291,48 @@ diverse varianten
 
 ### Timer
 De Timer is een belangrijke feature en moesten ook connecties bij zitten met andere scripts dus daar heb ik Unity Events gebruikt om functies op te roepen in een ander script zodat er ook tijd van gaat
+
+### Reward System
+```mermaid
+---
+config:
+  layout: elk
+---
+flowchart TD
+    A([CheckWinLoseCondition called]) --> B[Find RewardSystem]
+    B --> C{rewardSystem != null?}
+    C -->|No| D([Do nothing])
+    C -->|Yes| E{customerServed >=\ncustomersNeededToWin?}
+
+    E -->|Yes| F[ShowWinScreen]
+    E -->|No| G[ShowLoseScreen]
+
+    F --> H[UpdateWinScreenStats\nTime.timeScale = 0]
+    G --> I[UpdateWinScreenStats\nTime.timeScale = 0]
+
+    H & I --> J[Find RewardSystem again]
+    J --> K{rewardSystem != null?}
+    K -->|No| L[Skip stats update]
+    K -->|Yes| M{customerServed >=\ncustomersNeededToWin?}
+
+    M -->|Yes| N[StatusText = YOU WIN!]
+    M -->|No| O[StatusText = YOU LOSE!]
+
+    N & O --> P[Update MoneyText\nUpdate CustomerText]
+    L & P --> Q[winLoseScreen.SetActive true]
+
+    R([MainMenu called]) --> S[Time.timeScale = 1\nLoad StartScreen]
+    T([ReloadLevel called]) --> U[Time.timeScale = 1\nLoad Main]
+
+    style A fill:#2196F3,color:#fff
+    style D fill:#9E9E9E,color:#fff
+    style N fill:#4CAF50,color:#fff
+    style O fill:#f44336,color:#fff
+    style R fill:#9C27B0,color:#fff
+    style T fill:#9C27B0,color:#fff
+    style S fill:#9C27B0,color:#fff
+    style U fill:#9C27B0,color:#fff
+```
 
 ### Failure Consequences
 Ik wist eerst niet hoe ik dit zou gaan doen of wat er ging gebeuren, dus na een brainstorm sessie en gekeken hebben naar het originele spel kozen we er voor om tijd weg te halen als de klant de Diner boos weg zou gaan. Dit gebeurt door om een functie op te roepen via een Unity Event staat die in de Timer script beschikbaar is
