@@ -14,10 +14,24 @@ Dit project is gemaakt voor Android Telefoons
 De game bevat meerdere mechanics die hier behandeld worden.
 
 ### Player Movement
+Om de speler te laten bewegen heb ik een NavMeshAgent gebruikt in combinatie met een Raycast. Wanneer de speler op het scherm tikt of klikt, schiet er een ray vanuit de camera. Als de ray de grond raakt en er geen interactble object in de weg staat, wordt de positie doorgegeven aan de NavMeshAgent via SetDestination. De animatie wordt aangestuurd door de snelheid van de agent te checken als die groter is dan nul wordt de Walk-animatie afgespeeld.
+
+Voor de visuele feedback bij het tikken heb ik een object pool aangemaakt voor de TapMarkers. In plaats van elke keer een nieuw object te instantieren, worden er bij de start een vast aantal markers aangemaakt en inactief gezet in een Queue. Bij elke tik pakt de pool een marker uit de queue, zet hem op de juiste positie en zet hem achteraan de queue terug. De marker schaalt zichzelf via een AnimationCurve en zet zichzelf daarna inactief, zodat hij automatisch terugkeert naar de pool.
 
 ### Customer Dragging
+Om klanten naar een tafel te slepen heb ik een CustomerDragManager gemaakt die de input afhandelt. Bij het beginnen van een drag schiet er een ray vanuit de camera op de customerLayer. Als de klant gesleept mag worden, wordt hij opgeslagen als de actieve draggedCustomer. Tijdens het slepen wordt de positie van de klant elke frame geupdate via SetDraggedPosition, waarbij de klant iets omhoog gehouden wordt zodat hij niet door de grond gaat.
 
-### Customer Seating
+Wanneer de drag eindigt schiet er een ray op de tableLayer. De Table kijkt dan welke vrije stoel het dichtst bij het loslaat-punt ligt via sqrMagnitude en zet de klant daar neer via SnapToSeat. Als er geen vrije stoel is of de ray niets raakt, keert de klant terug naar zijn originele positie via ReturnToOrigin. In SnapToSeat wordt de klant ook naar de tafel gedraaid met LookRotation en wordt de Sit-animatie aangezet.
+
+Voor visuele feedback schaalt de klant groter tijdens het slepen via een coroutine in CustomerVisualFeedback die de schaal soepel interpoleert met Lerp. Daarnaast lichten vrije stoelen op terwijl je over ze sleept. De SeatHoverManager schiet elke frame een ray op de seatLayer en toont of verbergt de highlight van de SeatHighLight via Show en Hide. Bezette stoelen worden overgeslagen via IsSeatOccupied in de Table.
+ 
+###Customer Seating
+Wanneer de drag eindigt schiet er een ray op de tableLayer. De Table kijkt dan welke vrije stoel het dichtst bij het loslaat-punt ligt door de afstand te berekenen met sqrMagnitude en zet de klant daar neer via SnapToSeat. Als er geen vrije stoel is of de ray niets raakt, keert de klant terug naar zijn originele positie via ReturnToOrigin.
+
+In SnapToSeat wordt de klant op de stoelpositie geplaatst en naar de tafel gedraaid met LookRotation. De "Sit" animatie wordt aangezet en de bool canBeDragged wordt op false gezet zodat de klant niet opnieuw gesleept kan worden. Ook wordt een UnityEvent hasBeenSeated aangeroepen zodat andere systemen kunnen reageren op het plaatsnemen.
+
+Als een klant de stoel verlaat via LeaveSeat wordt de stoel vrijgegeven in de Table via FreeSeat, worden de referenties naar de stoel en tafel leeg gemaakt en wordt de "Sit" animatie uitgezet.
+
 
 ### Customer Types
 Door verschillende soorten klanten te willen hebben, heb ik besloten een Scriptable Object class te maken waar de standaard data in wordt gegeven voor hoeveel geld ze geven en wat voor soort ze zijn met een enum daar binnen. 
