@@ -413,6 +413,35 @@ leuk die drive through qua variatie
 * Wat zijn jullie mechanics? ik heb hier nu geen overzicht van wat moet je allemaal doen? hoe maak je eten? 
 ```
 
+## Sprint Review 2
+```
+Kim
+
+Ik wist niet wat ik nou moest doen
+Onduidelijk hoe je eten maakt en serveert
+Tutorial scherm die miste
+Schrijf notities op
+
+Audio was leuk
+
+Gwen
+UI was missend bij de Money en Customer counter
+Eind scherm pastte niet bij de Art style
+Goede samenhang met de art style
+Gameplay Video later doen als je in de phase zit
+
+Dieper onderzoek doen naar de doelgroep
+en bij reflectie ook zeggen wat er was en hoe je het hebt aangepakt
+
+overal onder de indruk met wat jullie hebben gemaakt
+```
 
 # Retrospective 
+<img width="1056" height="763" alt="image" src="https://github.com/user-attachments/assets/63644454-71be-46c0-a355-17ad821d0dad" />
+
 ![Foto van de retrospective in Miro](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Scrum/Retrospective.png)
+
+Retrospective 2
+
+<img width="1056" height="763" alt="image" src="https://github.com/user-attachments/assets/4f0580b5-251e-4f81-bcc6-b924d72b6011" />
+
