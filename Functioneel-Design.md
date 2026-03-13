@@ -7,7 +7,8 @@
 * Interactive Points
 * Reward System
 * Failure Consequences
-* Visual Feedback
+* player Movement
+* Customer Drag
 * UI
 * Mobile
 * Audio
@@ -35,6 +36,18 @@ Door klanten te serveren en ze niet boos weg te sturen kan je geld verdienen en 
 
 # Failure Consequences
 Het is ook belangrijk om negatieve effecten te krijgen tijdens het spelen. Als je de ongeduldige klant lang laat wachten is hij van plan weg te gaan lopen uit het restaurant. en zodra dat gebeurt gaat er tijd van jouw klok en dat lijdt naar een kans dat je het level niet haalt
+
+# PlayerMovement
+De player movement is een van de belangrijkste onderdelen van het spel. Als de player niet kan bewegen, kan de player ook geen mensen serveren of helpen.
+
+De player movement werkt via een tap op het scherm. Wanneer de speler op het scherm tapt, beweegt de player naar die locatie. Er wordt visuele feedback getoond zodat de speler kan zien waar er is geklikt.
+
+# Customer Drag
+Een drag-and-drop systeem waarmee customers kunnen worden opgepakt en bij een tafel kunnen worden neergezet. Wanneer een customer bij een tafel wordt geplaatst, gaat deze automatisch zitten op de stoel die het dichtst bij de plek staat waar de customer is neergezet.
+
+Wanneer de customer wegloopt, wordt de stoel automatisch weer vrijgegeven.
+
+Tijdens het oppakken van een customer en bij het hoveren boven een stoel wordt visuele feedback gegeven op de customer, zodat duidelijk is dat deze kan worden geplaatst.
 
 # UI
 De ui bestaat uit de main menu,Waar je kiest om het spel af te sluiten of om te gaan spelen, door op Play te klikken wordt je naar de level gebracht waar er een Timer UI staat die aftelt naar nul en die visueel ook een stopwatch heeft leeglopen. Daarnaast is er ook een counter voor het hoeveelheid geld dat je hebt verdient en de hoeveelheid klanten die je succesvol hebt geholpen. Als de tijd op is komt er een nieuw scherm naar voren die laat zien of je hebt gewonnen of verloren. Je ziet ook hoeveel geld je hebt verdient en of je de juiste aantal klanten hebt serveert. Daar onder heb je twee knoppen, een is een Retry knop om de level opnieuw te spelen en de andere knop is de Main Menu knop die je terug brengt naar het start scherm
