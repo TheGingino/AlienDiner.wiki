@@ -1,13 +1,10 @@
 # 1. Introduction
-
+Dit is waar onze challenges in staan en hoe wij het hebben opgelost.
 
 # 2. Technical overview
 
-
 ### Unity Versie
 We werkten in Unity versie 2022.3.62f3
-
-
 
 ### Platform
 Dit project is gemaakt voor Android Telefoons
@@ -48,10 +45,12 @@ De Timer is een belangrijke feature en moesten ook connecties bij zitten met and
 ### Failure Consequences
 Ik wist eerst niet hoe ik dit zou gaan doen of wat er ging gebeuren, dus na een brainstorm sessie en gekeken hebben naar het originele spel kozen we er voor om tijd weg te halen als de klant de Diner boos weg zou gaan. Dit gebeurt door om een functie op te roepen via een Unity Event staat die in de Timer script beschikbaar is
 
+![gif]()
+
 ### Win Lose Screen
 Ik vond het onnodig om meerdere screens last minute te maken dus ik besloot dynamisch te werken en de Status text te veranderen op basis van een check of je uberhaupt wel de voldoende hoeveelheid klanten hebt geserveerd en daardoor staat er via 1 scherm of je hebt gewonnen of hebt verloren met je geld en geserveerde klanten
 
-[gif]()
+![gif]()
 
 # 4. Game Builds
 Er zijn sinds sprint 2 dagelijks sprints gemaakt door Gino en worden vervolgens op een beschikbare Android telefoon gezet
