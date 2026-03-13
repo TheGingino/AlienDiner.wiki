@@ -9,6 +9,7 @@
 * Failure Consequences
 * player Movement
 * Customer Drag
+* Customer Seating
 * UI
 * Mobile
 * Audio
@@ -43,11 +44,10 @@ De player movement is een van de belangrijkste onderdelen van het spel. Als de p
 De player movement werkt via een tap op het scherm. Wanneer de speler op het scherm tapt, beweegt de player naar die locatie. Er wordt visuele feedback getoond zodat de speler kan zien waar er is geklikt.
 
 # Customer Drag
-Een drag-and-drop systeem waarmee customers kunnen worden opgepakt en bij een tafel kunnen worden neergezet. Wanneer een customer bij een tafel wordt geplaatst, gaat deze automatisch zitten op de stoel die het dichtst bij de plek staat waar de customer is neergezet.
+Een drag-and-drop systeem waarmee customers kunnen worden opgepakt en bij een tafel kunnen worden neergezet. Tijdens het oppakken van een customer en bij het hoveren boven een stoel wordt visuele feedback gegeven op de customer, zodat duidelijk is dat deze kan worden geplaatst.
 
-Wanneer de customer wegloopt, wordt de stoel automatisch weer vrijgegeven.
-
-Tijdens het oppakken van een customer en bij het hoveren boven een stoel wordt visuele feedback gegeven op de customer, zodat duidelijk is dat deze kan worden geplaatst.
+# Customer seating
+Wanneer een customer bij een tafel wordt geplaatst, gaat deze automatisch zitten op de stoel die het dichtst bij de plek staat waar de customer is neergezet. Wanneer de customer wegloopt, wordt de stoel automatisch weer vrijgegeven.
 
 # UI
 De ui bestaat uit de main menu,Waar je kiest om het spel af te sluiten of om te gaan spelen, door op Play te klikken wordt je naar de level gebracht waar er een Timer UI staat die aftelt naar nul en die visueel ook een stopwatch heeft leeglopen. Daarnaast is er ook een counter voor het hoeveelheid geld dat je hebt verdient en de hoeveelheid klanten die je succesvol hebt geholpen. Als de tijd op is komt er een nieuw scherm naar voren die laat zien of je hebt gewonnen of verloren. Je ziet ook hoeveel geld je hebt verdient en of je de juiste aantal klanten hebt serveert. Daar onder heb je twee knoppen, een is een Retry knop om de level opnieuw te spelen en de andere knop is de Main Menu knop die je terug brengt naar het start scherm
