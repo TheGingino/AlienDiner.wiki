@@ -1,17 +1,14 @@
 # Pull request conventions
-* Pull request should be from feature branch to develop only.
-* Name of the pull request should be the name of the branch.
-* Describe what you did.
-* Say Which changes you made.
-* Say how to test if applicable.
+* Pull Request kunnen alleen gemaakt worden van de feature branch naar Develop of de art-naam branch naar Art-Main en anders van Art Main naar Develop en andersom.
+* De naam van Pull Request is de naam van de branch die je wilt mergen.
+* Beschrijf wat je hebt gedaan of gemaakt.
 
 # Branch Conventions
-* Always branch from develop branch.
-* Name your branch without capitals.
-* Always start with a category: feature/ or bug/
-* Branch name should be the userstory. Example: feature/mistability
-* Never merge 2 feature branches, always make a pull request to develop.
+* Branch alleen van de Develop Branch.
+* Gebruik hoofdletters in de naam van de branch.
+* Gebruik de Develop categorie: feature/ or bug/
+* De Branch naam gebruikt de naam van de feature dus Feature/RewardSystem
+* Let erop dat je geen feature branches Merged, Pull Request alleen naar Develop
 
 # Commits
-* Commits should have a message that describes what changed or what you added. Bad example: Added Mist. Good example: Added the mist art asset and programmed that it can move.
-* Dont commit binary files.
+* Commits moeten een titel en beschrijving bevatten van wat er in die commit is gedaan.
