@@ -437,7 +437,6 @@ overal onder de indruk met wat jullie hebben gemaakt
 ```
 
 # Retrospective 
-<img width="1056" height="763" alt="image" src="https://github.com/user-attachments/assets/63644454-71be-46c0-a355-17ad821d0dad" />
 
 ![Foto van de retrospective in Miro](https://github.com/TheGingino/AlienDiner/blob/Develop/GitVisuals/Scrum/Retrospective.png)
 
