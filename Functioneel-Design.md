@@ -4,7 +4,6 @@
 
 ## Inhoudsopgave
 
-- [Functioneel Design Document](#functioneel-design-document)
   - [Inhoudsopgave](#inhoudsopgave)
   - [1. Grid System](#1-grid-system)
   - [2. Tile Types](#2-tile-types)
